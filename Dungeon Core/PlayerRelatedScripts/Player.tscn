@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://bfqusgd7q0urw"]
+
+[ext_resource type="Script" path="res://PlayerRelatedScripts/Attributes.gd" id="1_5omhr"]
+[ext_resource type="Script" path="res://PlayerRelatedScripts/SkillCasting.gd" id="2_g14x0"]
+
+[node name="Player" type="Node3D"]
+
+[node name="Attributes" type="Node" parent="."]
+script = ExtResource("1_5omhr")
+
+[node name="SkillCasting" type="Node" parent="."]
+script = ExtResource("2_g14x0")
